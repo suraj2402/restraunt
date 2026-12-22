@@ -1,0 +1,6 @@
+# SDLC factory project configuration, written by `sdlc setup`. Review it and commit it: everyone who
+# runs the factory in this repository uses this file.
+apiVersion: sdlc/project/v1
+project:
+  base_branch: main
+  name: restraunt
